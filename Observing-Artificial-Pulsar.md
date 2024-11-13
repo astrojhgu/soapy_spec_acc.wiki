@@ -9,6 +9,6 @@ Run command
 ```bash
 cargo run --bin raw2fb --release -- --freq 1420e6 --nch 4096 --in raw_data.bin -o a.fil -a 40
 ```
-to convert it to a `FILTERBANK` type file i.e., `a.fil`.
+to convert it to a `FILTERBANK` type file, i.e., `a.fil`.
 
-Then, use the `presto` or some other tool to folder it.
+Then, use the `presto` or some other tool to fold it.
